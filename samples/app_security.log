@@ -1,0 +1,32 @@
+2026-11-25 08:01:12 [INFO] Uruchomiono bramę autoryzacji VPN (wersja 4.2.1) na hoście 10.0.10.5
+2026-11-25 08:04:33 [INFO] Poprawne logowanie użytkownika jan.kowalski@firma.pl z adresu 192.168.10.24
+2026-11-25 08:11:05 [INFO] Poprawne logowanie użytkownika anna.nowak@firma.pl z adresu 192.168.10.31
+2026-11-25 08:14:19 [WARN] Przekroczono czas odpowiedzi serwera LDAP 10.0.10.20 (próba ponowienia dla p.wisniewski@firma.pl)
+2026-11-25 08:15:02 [FAILED] Nieudane logowanie SSH dla konta admin@firma.pl z adresu 185.220.101.42 (błędne hasło)
+2026-11-25 08:15:05 [FAILED] Nieudane logowanie SSH dla konta admin@firma.pl z adresu 185.220.101.42 (błędne hasło)
+2026-11-25 08:15:08 [FAILED] Nieudane logowanie SSH dla konta root@secops.local z adresu 185.220.101.42 (konto zablokowane)
+2026-11-25 08:15:11 [FAILED] Nieudane logowanie SSH dla konta backup.operator@firma.pl z adresu 185.220.101.42 (błędne hasło)
+2026-11-25 08:15:14 [UNAUTHORIZED] Odrzucono żądanie API /api/v1/users od 185.220.101.42 do serwera 10.0.10.12 (brak tokenu JWT)
+2026-11-25 08:22:40 [INFO] Odświeżono sesję VPN dla marek.zielinski@firma.pl (adres przydzielony: 10.8.0.14, źródło: 83.14.202.99)
+2026-11-25 08:30:00 [INFO] Automatyczna synchronizacja certyfikatów z 10.0.10.5 zakończona pomyślnie (kontakt: pki-admin@firma.pl)
+2026-11-25 08:41:17 [ERROR] Błąd zapisu sesji w bazie Redis 10.0.10.30 dla konta k.wojcik@partner-it.com.pl (kod ECONNRESET)
+2026-11-25 08:45:51 [INFO] Poprawne logowanie użytkownika tomasz.lewandowski@firma.pl z adresu 192.168.10.55
+2026-11-25 09:02:10 [FAILED] Nieudana autoryzacja RDP użytkownika serwis@zewnetrzny-audyt.eu z adresu 91.240.118.17
+2026-11-25 09:02:14 [FAILED] Nieudana autoryzacja RDP użytkownika serwis@zewnetrzny-audyt.eu z adresu 91.240.118.17
+2026-11-25 09:02:19 [FAILED] Nieudana autoryzacja RDP użytkownika administrator@firma.pl z adresu 91.240.118.17
+2026-11-25 09:03:01 [UNAUTHORIZED] Zablokowano skanowanie portów z 91.240.118.17 w kierunku hosta 10.0.10.5 (powiadomiono soc-alert@firma.pl)
+2026-11-25 09:15:44 [INFO] Pobrano raport audytowy przez m.kaminska@firma.pl z komputera 192.168.10.18
+2026-11-25 09:28:12 [WARN] Wysokie obciążenie puli połączeń TLS na bramie 10.0.10.5 (aktywne sesje: 142)
+2026-11-25 09:33:09 [ERROR] Awaria modułu sprawdzania CRL podczas weryfikacji certyfikatu użytkownika d.kaczmarek@firma.pl (serwer 10.0.10.8)
+2026-11-25 09:49:21 [INFO] Wylogowanie użytkownika jan.kowalski@firma.pl z adresu 192.168.10.24
+2026-11-25 10:05:11 [FAILED] Nieudane logowanie WebSSO dla konta dyrekcja@firma.pl z adresu 185.220.101.42 (nieprawidłowy kod MFA)
+2026-11-25 10:05:16 [FAILED] Nieudane logowanie WebSSO dla konta kadry@firma.pl z adresu 185.220.101.42 (błędne hasło)
+2026-11-25 10:05:22 [UNAUTHORIZED] Wykryto próbę wstrzyknięcia nagłówka z 185.220.101.42 na endpoint 10.0.10.12 (zgłoszenie dla incydent@firma.pl)
+2026-11-25 10:18:30 [INFO] Poprawne logowanie użytkownika ewa.mazur@firma.pl z adresu 192.168.10.72
+2026-11-25 10:42:05 [ERROR] Nie można otworzyć pliku klucza pomocniczego dla usługi powiadomień (powiadomienia@firma.pl, host 10.0.10.30)
+2026-11-25 11:00:00 [INFO] Wykonano kopię przyrostową konfiguracji zapory 10.0.10.1 (operator: backup.operator@firma.pl)
+2026-11-25 11:14:37 [FAILED] Błędny token API dla integracji helpdesk_24@partner-it.com.pl z adresu 172.16.40.88
+2026-11-25 11:20:55 [UNAUTHORIZED] Próba dostępu do zasobu /admin/config przez guest@test-lab.org z adresu 45.155.205.9 do 10.0.10.12
+2026-11-25 11:35:19 [INFO] Poprawne logowanie użytkownika anna.nowak@firma.pl z adresu 192.168.10.31
+2026-11-25 11:50:03 [ERROR] Przerwane połączenie tunelu IPsec pomiędzy 10.0.10.1 a oddziałem zdalnym 195.187.44.2 (kontakt: netadmin@firma.pl)
+2026-11-25 12:04:48 [INFO] Zakończono rotację dzienników systemowych na serwerze 10.0.10.5
